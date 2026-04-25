@@ -5,7 +5,7 @@ const LocationContact = () => {
   return (
     <section className="section bg-white" id="contact">
       <div className="container">
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '4rem', alignItems: 'center' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem', alignItems: 'center' }}>
           
           <div>
             <h2 style={{ marginBottom: '2rem' }}>Visit Our Clinic</h2>

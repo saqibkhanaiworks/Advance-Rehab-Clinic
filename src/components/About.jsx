@@ -5,15 +5,15 @@ const About = () => {
   return (
     <section className="section bg-white" id="about">
       <div className="container">
-        <div style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
+        <div style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center', marginBottom: '2rem' }}>
           <h2 className="text-primary">About Advance Rehab Clinic</h2>
-          <p style={{ fontSize: '1.25rem', marginBottom: '3rem' }}>
+          <p>
             Advance Rehab Clinic is a modern physiotherapy center focused on restoring mobility, 
             reducing pain, and improving quality of life using advanced rehabilitation techniques.
           </p>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem' }}>
+        <div className="services-grid">
           <div className="card text-center">
             <div style={{ background: '#e3f2fd', width: '80px', height: '80px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 1.5rem', color: '#1E88E5' }}>
               <HeartPulse size={40} />

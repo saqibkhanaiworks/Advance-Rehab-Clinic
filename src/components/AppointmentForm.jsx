@@ -31,7 +31,7 @@ const AppointmentForm = () => {
   return (
     <section className="section bg-light" id="book">
       <div className="container">
-        <div className="card" style={{ maxWidth: '800px', margin: '0 auto', padding: '3rem' }}>
+        <div className="card" style={{ maxWidth: '800px', margin: '0 auto' }}>
           <div className="text-center" style={{ marginBottom: '2rem' }}>
             <h2>Book Your Consultation</h2>
             <p>Fill out the form below and we will get back to you shortly to confirm your appointment.</p>

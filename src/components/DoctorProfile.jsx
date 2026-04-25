@@ -5,7 +5,7 @@ const DoctorProfile = () => {
   return (
     <section className="section bg-light" id="doctor">
       <div className="container">
-        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(300px, 400px) 1fr', gap: '4rem', alignItems: 'center' }}>
+        <div className="doctor-grid">
           
           <div style={{ position: 'relative', borderRadius: '16px', overflow: 'hidden', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.1)' }}>
             <div style={{ background: '#1E88E5', width: '100%', aspectRatio: '1/1', display: 'flex', alignItems: 'flex-end', justifyContent: 'center', paddingTop: '2rem' }}>
